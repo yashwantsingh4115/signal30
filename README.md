@@ -1,18 +1,32 @@
-# Signal30
+<div align="center">
 
-Dev and security news in 30 seconds, made for Indian builders.
+# ⚡ Signal30
 
-**Live:** https://YOUR-SITE.vercel.app
+**Dev and security news in 30 seconds, made for Indian builders.**
 
-## Features
-- Top and latest feed
-- Questions, Projects and CVE filters
-- A 30-second summary on every post
-- Submit, upvote and comment
-- Email sign up, login and password reset
-- Share posts on WhatsApp
+[**Live Website**](https://YOUR-SITE.vercel.app) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md)
 
-## Tech stack
-Next.js, React, Supabase, Vercel
+![Version](https://img.shields.io/badge/version-0.1.0-blue)
+![Next.js](https://img.shields.io/badge/Next.js-16-black)
+![Supabase](https://img.shields.io/badge/Supabase-backend-3ECF8E)
 
-Built by Yashwant. The source code is private.
+</div>
+
+## ✨ Features
+| Feature | What it does |
+|---|---|
+| 📰 Feed | Top and latest posts |
+| ⏱️ 30s summary | Get the point before opening a link |
+| 🔎 Filters | Questions, Projects and CVE |
+| ▲ Voting | One vote per user per post |
+| 💬 Comments | Discuss any post |
+| 🔐 Accounts | Sign up, log in, password reset |
+| 📲 Sharing | Share posts on WhatsApp |
+
+## 🛠️ Built with
+Next.js, React, Supabase and Vercel
+
+## 📬 Feedback
+Found a bug or have an idea? Open an issue.
+
+*Source code is private. Built by Yashwant.*
