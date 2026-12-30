@@ -1,3 +1,5 @@
+![Signal30](assets/banner.svg)
+
 <div align="center">
 
 # ⚡ Signal30
@@ -33,3 +35,10 @@ Found a bug or have an idea? Open an issue.
 
 ## 📚 Docs
 [User Guide](docs/USER_GUIDE.md) · [FAQ](docs/FAQ.md) · [Architecture](docs/ARCHITECTURE.md) · [Privacy](PRIVACY.md)
+
+## 🔄 How it works
+```mermaid
+flowchart LR
+  A[Sign up] --> B[Share a post] --> C[Community votes] --> D[Top feed]
+  C --> E[Comments]
+```

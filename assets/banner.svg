@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <rect width="1200" height="300" rx="16" fill="#0d1117"/>
+  <text x="600" y="150" text-anchor="middle" font-family="Arial" font-size="88" font-weight="bold" fill="#ffffff">⚡ Signal30</text>
+  <text x="600" y="215" text-anchor="middle" font-family="Arial" font-size="30" fill="#3ecf8e">Dev and security news in 30 seconds</text>
+</svg>
