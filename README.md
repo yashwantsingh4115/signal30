@@ -30,3 +30,6 @@ Next.js, React, Supabase and Vercel
 Found a bug or have an idea? Open an issue.
 
 *Source code is private. Built by Yashwant.*
+
+## 📚 Docs
+[User Guide](docs/USER_GUIDE.md) · [FAQ](docs/FAQ.md) · [Architecture](docs/ARCHITECTURE.md) · [Privacy](PRIVACY.md)
